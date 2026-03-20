@@ -1,0 +1,30 @@
+:root {
+    --bg: #CBC0AE;
+    --text: #2471FF;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #113583;
+        --text: #FAA722;
+        --autor:white;
+    }
+}
+
+body 
+{
+    font-family: Garamond, serif;
+    background-color: var(--bg);
+    display: block;
+    text-align: center;
+}
+
+    h1 
+    {
+        color: var(--text);
+    }
+
+    h2
+    {
+        color:var(--autor);
+    }
